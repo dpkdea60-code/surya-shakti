@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="8dp" android:background="@drawable/card_bg" android:layout_marginBottom="4dp">
+    <TextView android:id="@+id/itemDate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textSize="11sp" android:textColor="#ccc" />
+    <TextView android:id="@+id/itemGen" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp" android:textColor="#FFD700" android:paddingHorizontal="6dp" />
+    <TextView android:id="@+id/itemCons" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp" android:textColor="#40C4FF" android:paddingHorizontal="6dp" />
+    <TextView android:id="@+id/itemSavings" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp" android:textColor="#00E676" />
+</LinearLayout>

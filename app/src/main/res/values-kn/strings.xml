@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಸೂರ್ಯ ಶಕ್ತಿ</string>
+    <string name="solar_energy_monitor">ಸೌರ ಶಕ್ತಿ ಮಾನಿಟರ್</string>
+    <string name="sign_in">ಸೈನ್ ಇನ್</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="generation">ಉತ್ಪಾದನೆ</string>
+    <string name="consumption">ಬಳಕೆ</string>
+    <string name="savings">ಉಳಿತಾಯ</string>
+    <string name="solar_coverage">ಸೌರ ವ್ಯಾಪ್ತಿ</string>
+    <string name="battery_status">ಬ್ಯಾಟರಿ ಸ್ಥಿತಿ</string>
+    <string name="energy_log">ಶಕ್ತಿ ಲಾಗ್</string>
+    <string name="log_data">ಡೇಟಾ ಲಾಗ್ ಮಾಡಿ</string>
+    <string name="pick_date">ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="language">ಭಾಷೆ</string>
+</resources>

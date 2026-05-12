@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">सूर्य शक्ति</string>
+    <string name="solar_energy_monitor">सौर ऊर्जा मॉनिटर</string>
+    <string name="sign_in">साइन इन करें</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="generation">उत्पादन</string>
+    <string name="consumption">खपत</string>
+    <string name="savings">बचत</string>
+    <string name="solar_coverage">सौर कवरेज</string>
+    <string name="battery_status">बैटरी स्थिति</string>
+    <string name="energy_log">ऊर्जा लॉग</string>
+    <string name="log_data">डेटा लॉग करें</string>
+    <string name="pick_date">तारीख चुनें</string>
+    <string name="language">भाषा</string>
+</resources>

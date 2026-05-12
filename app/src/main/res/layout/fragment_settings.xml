@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A1A2E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Advanced Settings"
+            android:textColor="#FFD700"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- User Profile Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <TextView
+                android:id="@+id/txtUser"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="User Name"
+                android:textColor="#fff"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/txtEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="email@example.com"
+                android:textColor="#888"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Language Selector -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="App Language"
+                android:textColor="#888"
+                android:textSize="12sp" />
+            <RadioGroup
+                android:id="@+id/rgLanguage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+                <RadioButton android:id="@+id/rbEn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="English" android:textColor="#fff" />
+                <RadioButton android:id="@+id/rbKn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="ಕನ್ನಡ" android:textColor="#fff" />
+                <RadioButton android:id="@+id/rbHi" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="हिन्दी" android:textColor="#fff" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <!-- Energy Configuration -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Electricity Rate (per Unit)"
+                android:textColor="#888"
+                android:textSize="12sp" />
+            <EditText
+                android:id="@+id/inputRate"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/input_bg"
+                android:hint="₹ 0.00"
+                android:inputType="numberDecimal"
+                android:padding="10dp"
+                android:textColor="#fff" />
+            <Button
+                android:id="@+id/btnUpdateRate"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/btn_gold"
+                android:text="Update Rate"
+                android:textColor="#1A1A2E"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Payback Calculator -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Investment Payback Calculator"
+                android:textColor="#FFD700"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+            <EditText
+                android:id="@+id/inputInvestment"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/input_bg"
+                android:hint="Total Investment (₹)"
+                android:inputType="numberDecimal"
+                android:padding="10dp"
+                android:textColor="#fff" />
+            <Button
+                android:id="@+id/btnCalcPayback"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/btn_gold"
+                android:text="Calculate ROI"
+                android:textColor="#1A1A2E"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/txtPaybackResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="#00E676"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Subsidies -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Government Subsidies (India)"
+                android:textColor="#FFD700"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="• PM-Surya Ghar: Muft Bijli Yojana (Up to ₹78,000 subsidy)\n• Rooftop Solar Phase-II\n• State-specific DISCOM incentives"
+                android:textColor="#ccc"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Energy Flow Visual -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Real-time Energy Flow"
+                android:textColor="#FFD700"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="☀️ Panels" android:textColor="#FFD700" android:layout_gravity="top|center_horizontal" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏠 Home" android:textColor="#40C4FF" android:layout_gravity="center" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔋 Battery" android:textColor="#00E676" android:layout_gravity="bottom|start" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⚡ Grid" android:textColor="#fff" android:layout_gravity="bottom|end" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnBackup"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/btn_outline"
+            android:text="Backup Data"
+            android:textColor="#FFD700" />
+
+        <Button
+            android:id="@+id/btnRestore"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/btn_outline"
+            android:text="Restore Data"
+            android:textColor="#00E676" />
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/btn_outline"
+            android:text="Wipe All Data"
+            android:textColor="#FF5252" />
+
+        <Button
+            android:id="@+id/btnLogoutSettings"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/btn_outline"
+            android:text="Logout Account"
+            android:textColor="#FFD700"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
